@@ -1,111 +1,68 @@
-# Hi, I'm Daniel Bogale
+# Daniel Bogale
 
-**AI & Full Stack Engineer** at **AyAutomate**. I build AI agents and automations that run in production, and the full-stack apps around them.
+I'm an AI and full-stack engineer in Addis Ababa, Ethiopia. I build n8n and Claude automations, React and Next.js web apps, and APIs.
 
-## About me
+I'm a forward deployed engineer at AyAutomate, where I work with client teams in the USA and the Netherlands. I also work part-time for OnSocial in London, and I'm taking new freelance projects.
 
-- AI & Full Stack Engineer at **AyAutomate**, previously Senior Software Developer at **3BL Enterprises**
-- I build AI agents and automations for client teams, end to end
-- **A2SV** grad, 200+ problems on LeetCode, Codeforces, and AtCoder
+[Website](https://www.danielbogale.com) · [Hire me](https://www.danielbogale.com/hire) · [Book a call](https://cal.com/daniel-bogale) · [Resume](https://www.danielbogale.com/resume) · [LinkedIn](https://www.linkedin.com/in/daniel-bogale/) · [Upwork](https://www.upwork.com/freelancers/~01581342a756dd8477)
 
-## Projects
+## AI workflows for sales teams
 
-- **Dasesa** (survey platform): [dasesa.co](https://dasesa.co)
-- **GradGallery** (graduation memories): [gradgallery.et](https://gradgallery.danielbogale.com)
-- **Arif Get** (LMS + Freelance marketplace): [arifget.com](https://arifget.com)
+<a href="https://www.danielbogale.com/projects/sales-ai-workflows"><img src="assets/projects/sales-ai-workflows.png" alt="A map of three connected sales workflows, with separate marks for the steps done by code, by AI and by a person" width="100%"></a>
 
+These n8n and Claude workflows research leads, score them, read sales calls and update HubSpot. Code checks what the AI writes, and a person approves every email before it's sent. [How the workflows work](https://www.danielbogale.com/projects/sales-ai-workflows)
 
-More at [danielbogale.com](https://danielbogale.com)
+## Products I've worked on
 
-## Connect with me
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.danielbogale.com/projects/gradgallery"><img src="assets/projects/gradgallery.jpg" alt="GradGallery home page" width="100%"></a><br>
+      <a href="https://www.danielbogale.com/projects/gradgallery"><b>GradGallery</b></a><br>
+      A digital yearbook that unlocks once the class joins. I designed it, built it and host it.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.danielbogale.com/projects/dasesa"><img src="assets/projects/dasesa.jpg" alt="Dasesa home page" width="100%"></a><br>
+      <a href="https://www.danielbogale.com/projects/dasesa"><b>Dasesa</b></a><br>
+      A survey platform for academic research. 100+ researchers and 10,000+ respondents have used it.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.danielbogale.com/projects/arifget"><img src="assets/projects/arifget.jpg" alt="Arifget home page" width="100%"></a><br>
+      <a href="https://www.danielbogale.com/projects/arifget"><b>Arifget</b></a><br>
+      A marketplace where Ethiopian freelancers find work, sell digital goods and take courses.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.danielbogale.com/projects/feed-filter-ai"><img src="assets/projects/feed-filter-ai.jpg" alt="FeedFilterAI browser extension panels" width="100%"></a><br>
+      <a href="https://www.danielbogale.com/projects/feed-filter-ai"><b>FeedFilterAI</b></a><br>
+      A browser extension that hides what you don't want to see, using rules you write in plain words.
+    </td>
+  </tr>
+</table>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/daniel-bogale/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/daniel_bogale_)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/daniel_bogale)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/channels/896721669996052501/896721669996052504)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=LeetCode&logoColor=white)](https://leetcode.com/u/daniel-bogale)
-[![Codeforces](https://img.shields.io/badge/Codeforces-%231F8ACB.svg?logo=codeforces&logoColor=white)](https://codeforces.com/profile/daniel-bogale)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_danielbogale)
+Most of my client code is private. The [project pages](https://www.danielbogale.com/projects) explain what I built and how.
 
-## Tech stack
+## Open source
 
-#### AI & automation
-![Claude](https://img.shields.io/badge/Claude%20Agent%20SDK-%23D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-%23412991?style=for-the-badge&logo=openai&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex%20AI-%234285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-%23EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-%231C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-%23FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
-![Hookdeck](https://img.shields.io/badge/Webhooks-%23333333?style=for-the-badge&logo=webhooks&logoColor=white)
+[anti-ai-writing-humanizer](https://github.com/daniel-bogale/anti-ai-writing-humanizer) is a skill for Claude Code, Cursor, Codex and OpenClaw that rewrites text so it doesn't read as AI.
 
-#### Languages
-![Python](https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34C26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Tools I use
 
-#### Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-%23092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-%23E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-%23E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-%23010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+| | |
+|---|---|
+| AI and automation | n8n, Claude Agent SDK, Anthropic API, Vertex AI |
+| Sales tools | HubSpot, Gong, Slack API, Lemlist, Apify |
+| Web apps | TypeScript, React, Next.js, Vue, Tailwind CSS |
+| Backend | Node.js, NestJS, Python, FastAPI, Django |
+| Data | PostgreSQL, Supabase, BigQuery, MongoDB, Redis |
+| Cloud | Google Cloud, Docker, GitHub Actions, Vercel |
 
-#### Frontend
-![React](https://img.shields.io/badge/React-%2361DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-%2361DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2306B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/React%20Query-%23FF4154?style=for-the-badge&logo=react-query&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-%23161618?style=for-the-badge&logo=shadcnui&logoColor=white)
+## Certificate and training
 
-#### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-%232D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+- [Claude Certified Architect, Foundations](https://www.credly.com/badges/75938ee5-8b08-4098-91c2-d9e2b4c7d54c/public_url), from Anthropic, November 2026
+- [A2SV](https://a2sv.org/) competitive programming, 300+ problems solved on [LeetCode](https://leetcode.com/u/daniel-bogale), [Codeforces](https://codeforces.com/profile/daniel-bogale) and AtCoder
 
-#### DevOps & cloud
-![Docker](https://img.shields.io/badge/Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white)
+## Contact
 
-#### Design & collaboration
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-%230052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7?style=for-the-badge&logo=trello&logoColor=white)
-
-## Profile stats
-
-[![Streak](https://nirzak-streak-stats.vercel.app?user=daniel-bogale&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github.com/daniel-bogale)
-<p><img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=daniel-bogale&show_icons=true&locale=en&theme=dark&hide_border=true" alt="daniel-bogale" width=500px height=200px /></p>
-<p><img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=daniel-bogale&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&card_width=450px" alt="daniel-bogale"/></p>
-
-<p>
-  <img src="https://github.com/daniel-bogale/daniel-bogale/blob/output/github-snake-dark.svg" alt="GitHub Snake Animation"/>
-</p>
-
-## Support my work
-
-If you find my work helpful, you can support me here:
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/daniel.bogale)
-
----
-
-⭐️ *Thanks for stopping by. Explore the repos, or reach out if you want to build something.*
-
-<div>
-  <img src="https://visitcountpro.netlify.app/api?id=daniel-bogale&pretty=true" alt="Profile views"/>
-  <sup>Profile views tracked since <strong>Jan 1, 2025</strong></sup>
-</div>
+[Email](mailto:dannybg090909@gmail.com) · [Telegram](https://t.me/daniel_bogale) · [X](https://x.com/daniel_bogale_) · [Blog](https://www.danielbogale.com/blog) · [Buy me a coffee](https://buymeacoffee.com/daniel.bogale)
