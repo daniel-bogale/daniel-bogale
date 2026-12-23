@@ -49,7 +49,7 @@ Most of my client code is private. The [project pages](https://www.danielbogale.
 
 ## Tools I use
 
-| | |
+| Area | Tools |
 |---|---|
 | AI and automation | n8n, Claude Agent SDK, Anthropic API, Vertex AI |
 | Sales tools | HubSpot, Gong, Slack API, Lemlist, Apify |
